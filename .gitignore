@@ -1,0 +1,30 @@
+# 忽略資料集和模型
+dataset/
+data/
+*.csv
+*.zip
+*.pt
+*.h5
+
+# 忽略實驗結果與 log
+output/
+results/
+*.log
+
+# 忽略暫存與編譯檔
+*.tmp
+*.bak
+*.exe
+*.out
+
+# 忽略 Jupyter checkpoint
+.ipynb_checkpoints/
+
+# 忽略 Python 編譯後檔案
+__pycache__/
+*.pyc
+
+# 忽略 VSCode 設定
+.vscode/
+
+
