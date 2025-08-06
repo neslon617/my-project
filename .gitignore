@@ -1,30 +1,28 @@
-# 忽略資料集和模型
+# 資料集與模型
 dataset/
-data/
 *.csv
-*.zip
 *.pt
 *.h5
 
-# 忽略實驗結果與 log
+# 實驗輸出
 output/
 results/
 *.log
 
-# 忽略暫存與編譯檔
+# 暫存檔
 *.tmp
 *.bak
+
+# 編譯產物
 *.exe
 *.out
 
-# 忽略 Jupyter checkpoint
+# Jupyter 暫存
 .ipynb_checkpoints/
 
-# 忽略 Python 編譯後檔案
-__pycache__/
-*.pyc
-
-# 忽略 VSCode 設定
+# VSCode 設定
 .vscode/
 
-
+# Python cache
+__pycache__/
+*.pyc
